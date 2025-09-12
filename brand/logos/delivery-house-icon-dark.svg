@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style="color:#5DF0C7">
+  <title>Maison de Livraison — Icône (Sombre)</title>
+  <desc>Icône stylisée d'une maison avec flèche de livraison et lignes de vitesse pour fond sombre.</desc>
+  <g id="icon" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Maison -->
+    <path d="M32 10 L10 28 L16 28 L16 50 H48 V28 L54 28 Z" fill="currentColor"/>
+
+    <!-- Lignes de vitesse -->
+    <path d="M6 28 H18" stroke="currentColor" stroke-width="4"/>
+    <path d="M10 34 H20" stroke="currentColor" stroke-width="4"/>
+    <path d="M8 40 H18" stroke="currentColor" stroke-width="4"/>
+
+    <!-- Flèche de livraison sous la maison -->
+    <path d="M18 48 C 28 54, 40 54, 52 48" stroke="currentColor" stroke-width="4" fill="none"/>
+    <path d="M52 48 l-6 -4 v8 z" fill="currentColor"/>
+  </g>
+</svg>
+

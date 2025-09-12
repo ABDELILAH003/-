@@ -1,0 +1,32 @@
+<svg width="340" height="96" viewBox="0 0 340 96" fill="none" xmlns="http://www.w3.org/2000/svg" style="color:#F9FAFB">
+  <title>Maison de Livraison — Lockup (Sombre)</title>
+  <desc>Logo combiné avec icône et nom de marque pour fond sombre.</desc>
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5DF0C7"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <g id="lockup" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Icône à gauche -->
+    <g transform="translate(12,16)" style="color:#5DF0C7">
+      <path d="M32 10 L10 28 L16 28 L16 50 H48 V28 L54 28 Z" fill="url(#g1)"/>
+      <path d="M6 28 H18" stroke="currentColor" stroke-width="4"/>
+      <path d="M10 34 H20" stroke="currentColor" stroke-width="4"/>
+      <path d="M8 40 H18" stroke="currentColor" stroke-width="4"/>
+      <path d="M18 48 C 28 54, 40 54, 52 48" stroke="currentColor" stroke-width="4" fill="none"/>
+      <path d="M52 48 l-6 -4 v8 z" fill="currentColor"/>
+    </g>
+
+    <!-- Nom de marque -->
+    <g transform="translate(96,20)">
+      <text x="0" y="36" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="0.5" fill="#F9FAFB">
+        Maison de Livraison
+      </text>
+      <text x="2" y="58" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="500" fill="#93C5FD" letter-spacing="0.2">
+        Rapide. Fiable. Partout.
+      </text>
+    </g>
+  </g>
+</svg>
+
